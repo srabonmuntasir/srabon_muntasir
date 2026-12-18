@@ -11,7 +11,7 @@
 
 ---
 
-## 👨‍💻 About Me
+##  About Me
 
 - 🔐 Passionate about Cybersecurity and Ethical Hacking.
 - 🐍 Learning Python Programming.
@@ -52,11 +52,6 @@
 
 ---
 
-## 🛠️ Skills & Technologies
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,linux,bash,git,github,html,css,js" />
-</p>
 
 ### Currently Learning
 
@@ -81,11 +76,7 @@
 
 ---
 
-##  GitHub Contribution Streak
 
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=srabon_muntasir&theme=tokyonight&hide_border=true" />
-</p>
 
 ---
 
