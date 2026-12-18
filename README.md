@@ -1,5 +1,5 @@
 # srabon_muntasir
-<h1 align="center">Hi, I'm Srabon Muntasir 👋</h1>
+<h1 align="center">Hey,this is Srabon Muntasir </h1>
 
 <h3 align="center">
   Cybersecurity Enthusiast | Python Developer | Ethical Hacking Learner
@@ -81,7 +81,7 @@
 
 ---
 
-## 🔥 GitHub Contribution Streak
+##  GitHub Contribution Streak
 
 <p align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=srabon_muntasir&theme=tokyonight&hide_border=true" />
@@ -89,13 +89,13 @@
 
 ---
 
-## 🚀 Featured Projects
+##  Featured Projects
 
 - 🐍 Python Security Tools
 - 🐧 Linux & Bash Scripts
 - 🔐 Cybersecurity Learning Notes
 - 🌐 Web Development Projects
-- 🤖 AI & Automation Experiments
+
 
 ---
 
@@ -113,7 +113,7 @@
 ---
 
 <p align="center">
-  <h3>Learning Today, Securing Tomorrow. 🔐</h3>
+  <h3>Learning Today, Securing Tomorrow. </h3>
 </p>
 
 <p align="center">
